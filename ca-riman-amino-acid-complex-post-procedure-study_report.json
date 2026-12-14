@@ -856,5 +856,9 @@
       ],
       "conclusion": "Le Complexe de 17 Acides Aminés de RIMAN démontre une efficacité exceptionnelle dans le maintien de l'hydratation de la peau au sein des microclimats difficiles du Canada, comme en témoigne une note Top-2-Box de 92.0% pour les performances à faible humidité. Bien que la texture de la formulation et le profil de sécurité (Tolérance au Microfluidiseur) soient bien accueillis, le Score Net de Recommandation global de -7.0 signale une déconnexion entre la supériorité clinique et la confiance/perception des prix des consommateurs. Le succès sur le marché canadien dépend de la réduction de cet écart grâce à un plaidoyer B2B ciblé, une communication transparente des bénéfices du brevet de 'Maintien de l'Hydratation' et une disponibilité commerciale élargie. En tirant parti du fort soutien des professionnels esthétiques (Moyenne 4.00) et en abordant les points de douleur spécifiques des segments à faibles revenus, RIMAN peut transformer son attrait de niche actuel en une adoption grand public plus large, consolidant sa position de leader dans les soins dermatologiques post-procédure."
     }
+  },
+  "dois": {
+    "kaggle": "10.34740/kaggle/dsv/22383536",
+    "huggingface": "10.57967/hf/11688"
   }
 }
